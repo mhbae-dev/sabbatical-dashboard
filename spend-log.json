@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:44:26.008Z",
+ "updated": "2026-11-29T16:44:51.108Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3179,6 +3179,14 @@
    "cat": "noSpend",
    "date": "2026-11-29",
    "ts": "2026-11-29T16:44:25.121Z"
+  },
+  {
+   "id": "mx22ktpq0mtm",
+   "cat": "taskDone",
+   "key": "todo:Book Incheon airport hotel for Wed 25 Nov (Darakhyu T1 or Unseo)",
+   "what": "Book Incheon airport hotel for Wed 25 Nov (Darakhyu T1 or Unseo)",
+   "date": "2026-11-30",
+   "ts": "2026-11-29T16:44:50.414Z"
   }
  ]
 }
