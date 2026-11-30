@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:05:41.229Z",
+ "updated": "2026-11-30T07:01:01.629Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3208,6 +3208,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-11-30T03:05:40.665Z"
+  },
+  {
+   "id": "mx2x5vcsih4v",
+   "date": "2026-11-30",
+   "cat": "other",
+   "kind": "activities",
+   "pay": "card",
+   "amount": 9.18,
+   "currency": "GBP",
+   "gbp": 9.18,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-11-30T07:01:00.797Z"
   }
  ]
 }
