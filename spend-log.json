@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:45:16.816Z",
+ "updated": "2026-11-30T03:05:41.229Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3195,6 +3195,19 @@
    "what": "K-ETA for Korea – check rules for entries after 31 Dec",
    "date": "2026-11-30",
    "ts": "2026-11-29T16:45:16.216Z"
+  },
+  {
+   "id": "mx2or86w3b86",
+   "date": "2026-11-30",
+   "cat": "food",
+   "kind": "meals",
+   "pay": "card",
+   "amount": 13.76,
+   "currency": "GBP",
+   "gbp": 13.76,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-11-30T03:05:40.665Z"
   }
  ]
 }
