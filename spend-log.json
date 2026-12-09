@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:45:24.560Z",
+ "updated": "2026-12-09T05:38:01.632Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3344,6 +3344,14 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-08T04:45:23.921Z"
+  },
+  {
+   "id": "mxfp5sq07770",
+   "cat": "taskDone",
+   "key": "todo:Book Seoul → London (mid-Jan)",
+   "what": "Book Seoul → London (mid-Jan)",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T05:38:00.744Z"
   }
  ]
 }
