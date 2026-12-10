@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:38:01.632Z",
+ "updated": "2026-12-10T05:03:41.811Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3352,6 +3352,19 @@
    "what": "Book Seoul → London (mid-Jan)",
    "date": "2026-12-09",
    "ts": "2026-12-09T05:38:00.744Z"
+  },
+  {
+   "id": "mxh3diaebccv",
+   "date": "2026-12-10",
+   "cat": "food",
+   "kind": "meals",
+   "pay": "card",
+   "amount": 28.04,
+   "currency": "GBP",
+   "gbp": 28.04,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-10T05:03:41.270Z"
   }
  ]
 }
