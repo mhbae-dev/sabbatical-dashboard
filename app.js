@@ -154,9 +154,9 @@ function renderOverview(M){
 }
 
 // ---------- daily budget
-const DEFAULT_RATES = {KRW:1790, JPY:208, VND:34430, THB:44.4, MYR:5.4, SGD:1.69, TWD:42.1};
-const CUR = {GBP:{sym:"£",step:0.01},KRW:{sym:"₩",step:500},JPY:{sym:"¥",step:100},VND:{sym:"₫",step:5000},THB:{sym:"฿",step:10},MYR:{sym:"RM",step:1},SGD:{sym:"S$",step:1},TWD:{sym:"NT$",step:10}};
-const COUNTRY_CUR = {"Korea":["KRW"],"Japan":["JPY"],"Vietnam":["VND"],"Thailand":["THB"],"Malaysia & Singapore":["MYR"],"Taiwan":["TWD"]};
+const DEFAULT_RATES = {KRW:1790, JPY:208, VND:34430, IDR:24000, CNY:9.4, THB:44.4, MYR:5.4, SGD:1.69, TWD:42.1};
+const CUR = {GBP:{sym:"£",step:0.01},KRW:{sym:"₩",step:500},JPY:{sym:"¥",step:100},VND:{sym:"₫",step:5000},THB:{sym:"฿",step:10},MYR:{sym:"RM",step:1},SGD:{sym:"S$",step:1},TWD:{sym:"NT$",step:10},IDR:{sym:"Rp",step:1000},CNY:{sym:"CN¥",step:1}};
+const COUNTRY_CUR = {"Korea":["KRW"],"Japan":["JPY"],"Vietnam":["VND"],"Thailand":["THB"],"Malaysia & Singapore":["MYR"],"Taiwan":["TWD"],"Indonesia":["IDR"],"Japan or China":["JPY","CNY"]};
 let RATES = {...DEFAULT_RATES};
 try { const saved = JSON.parse(localStorage.getItem("sabbatical-rates")||"null"); if (saved) RATES = {...RATES, ...saved}; } catch(e){}
 const rate = c => c==="GBP" ? 1 : RATES[c];
