@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:03:59.094Z",
+ "updated": "2026-12-11T10:04:25.733Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3397,6 +3397,19 @@
    "rate": 1,
    "note": "KTX",
    "ts": "2026-12-11T10:03:58.263Z"
+  },
+  {
+   "id": "mxitk3mun723",
+   "date": "2026-12-11",
+   "cat": "admin",
+   "kind": "admin",
+   "pay": "card",
+   "amount": 21.92,
+   "currency": "GBP",
+   "gbp": 21.92,
+   "rate": 1,
+   "note": "Bali Visa",
+   "ts": "2026-12-11T10:04:25.062Z"
   }
  ]
 }
