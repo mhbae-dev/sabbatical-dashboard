@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:24:06.004Z",
+ "updated": "2026-12-11T10:03:59.094Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3384,6 +3384,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-11T05:24:05.287Z"
+  },
+  {
+   "id": "mxitjiyfj0st",
+   "date": "2026-12-11",
+   "cat": "rail",
+   "kind": "train",
+   "pay": "card",
+   "amount": 24.47,
+   "currency": "GBP",
+   "gbp": 24.47,
+   "rate": 1,
+   "note": "KTX",
+   "ts": "2026-12-11T10:03:58.263Z"
   }
  ]
 }
