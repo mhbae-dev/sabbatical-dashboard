@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:19:04.830Z",
+ "updated": "2026-12-14T07:33:29.527Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3474,6 +3474,20 @@
    "rate": 1,
    "note": "Ktx back to mum and dads",
    "ts": "2026-12-14T07:19:04.243Z"
+  },
+  {
+   "id": "mxmyhjuue6wj",
+   "date": "2026-12-14",
+   "cat": "transport",
+   "kind": "transport",
+   "pay": "card",
+   "amount": 3.09,
+   "currency": "GBP",
+   "gbp": 3.09,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-14T07:33:28.902Z",
+   "fund": "spread"
   }
  ]
 }
