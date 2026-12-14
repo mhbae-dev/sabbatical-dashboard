@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:17:46.829Z",
+ "updated": "2026-12-14T04:17:55.600Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3435,6 +3435,19 @@
    "cat": "noSpend",
    "date": "2026-12-13",
    "ts": "2026-12-14T04:17:46.299Z"
+  },
+  {
+   "id": "mxmri1zcl1zw",
+   "date": "2026-12-14",
+   "cat": "food",
+   "kind": "coffee",
+   "pay": "card",
+   "amount": 8.56,
+   "currency": "GBP",
+   "gbp": 8.56,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-14T04:17:55.080Z"
   }
  ]
 }
