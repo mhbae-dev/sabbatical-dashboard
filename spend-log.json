@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:33:29.527Z",
+ "updated": "2026-12-14T07:33:39.673Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3485,9 +3485,10 @@
    "currency": "GBP",
    "gbp": 3.09,
    "rate": 1,
-   "note": "",
+   "note": "Tmoney",
    "ts": "2026-12-14T07:33:28.902Z",
-   "fund": "spread"
+   "fund": "spread",
+   "edited": "2026-12-14T07:33:39.077Z"
   }
  ]
 }
