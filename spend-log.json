@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:02:05.719Z",
+ "updated": "2026-12-14T05:02:21.431Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3448,6 +3448,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-14T04:17:55.080Z"
+  },
+  {
+   "id": "mxmt35h3y1cf",
+   "date": "2026-12-14",
+   "cat": "shop",
+   "kind": "essentials",
+   "pay": "card",
+   "amount": 28.62,
+   "currency": "GBP",
+   "gbp": 28.62,
+   "rate": 1,
+   "note": "Esim",
+   "ts": "2026-12-14T05:02:18.999Z"
   }
  ]
 }
