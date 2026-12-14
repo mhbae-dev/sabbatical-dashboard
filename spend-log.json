@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:02:21.431Z",
+ "updated": "2026-12-14T07:19:04.830Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3461,6 +3461,19 @@
    "rate": 1,
    "note": "Esim",
    "ts": "2026-12-14T05:02:18.999Z"
+  },
+  {
+   "id": "mxmxz0ojot2i",
+   "date": "2026-12-14",
+   "cat": "rail",
+   "kind": "train",
+   "pay": "card",
+   "amount": 24.51,
+   "currency": "GBP",
+   "gbp": 24.51,
+   "rate": 1,
+   "note": "Ktx back to mum and dads",
+   "ts": "2026-12-14T07:19:04.243Z"
   }
  ]
 }
