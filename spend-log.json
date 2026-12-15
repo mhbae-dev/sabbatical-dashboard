@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:11:34.606Z",
+ "updated": "2026-12-15T10:40:28.337Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3528,6 +3528,19 @@
    "rate": 1,
    "note": "Lunch",
    "ts": "2026-12-15T04:11:33.798Z"
+  },
+  {
+   "id": "mxoklutoozbi",
+   "date": "2026-12-15",
+   "cat": "food",
+   "kind": "meals",
+   "pay": "card",
+   "amount": 29.39,
+   "currency": "GBP",
+   "gbp": 29.39,
+   "rate": 1,
+   "note": "훠궈",
+   "ts": "2026-12-15T10:40:27.468Z"
   }
  ]
 }
