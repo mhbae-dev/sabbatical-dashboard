@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:11:10.415Z",
+ "updated": "2026-12-15T03:57:55.492Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3502,6 +3502,19 @@
    "rate": 1,
    "note": "Suitcase cover",
    "ts": "2026-12-15T01:11:08.949Z"
+  },
+  {
+   "id": "mxo685ptuf7r",
+   "date": "2026-12-15",
+   "cat": "food",
+   "kind": "coffee",
+   "pay": "card",
+   "amount": 3.58,
+   "currency": "GBP",
+   "gbp": 3.58,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-15T03:57:53.777Z"
   }
  ]
 }
