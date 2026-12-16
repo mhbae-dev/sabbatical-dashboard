@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:10:23.704Z",
+ "updated": "2026-12-16T05:34:09.916Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3554,6 +3554,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-16T02:10:22.932Z"
+  },
+  {
+   "id": "mxpp3sq0wbwx",
+   "date": "2026-12-16",
+   "cat": "food",
+   "kind": "groceries",
+   "pay": "card",
+   "amount": 3.07,
+   "currency": "GBP",
+   "gbp": 3.07,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-16T05:34:09.192Z"
   }
  ]
 }
