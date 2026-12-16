@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:40:28.337Z",
+ "updated": "2026-12-16T02:10:23.704Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3541,6 +3541,19 @@
    "rate": 1,
    "note": "훠궈",
    "ts": "2026-12-15T10:40:27.468Z"
+  },
+  {
+   "id": "mxphtqvootrf",
+   "date": "2026-12-16",
+   "cat": "transport",
+   "kind": "transport",
+   "pay": "card",
+   "amount": 3.11,
+   "currency": "GBP",
+   "gbp": 3.11,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-16T02:10:22.932Z"
   }
  ]
 }
