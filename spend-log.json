@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:25:38.711Z",
+ "updated": "2026-12-17T06:54:26.064Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3620,6 +3620,20 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-17T06:25:37.273Z"
+  },
+  {
+   "id": "mxr7eut3b45t",
+   "date": "2026-12-17",
+   "cat": "shop",
+   "kind": "essentials",
+   "pay": "card",
+   "amount": 15.58,
+   "currency": "GBP",
+   "gbp": 15.58,
+   "rate": 1,
+   "note": "Slippers",
+   "ts": "2026-12-17T06:54:24.375Z",
+   "fund": "spread"
   }
  ]
 }
