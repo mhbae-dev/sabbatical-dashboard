@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:54:26.064Z",
+ "updated": "2026-12-17T08:59:21.671Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3634,6 +3634,19 @@
    "note": "Slippers",
    "ts": "2026-12-17T06:54:24.375Z",
    "fund": "spread"
+  },
+  {
+   "id": "mxrbvj4qthkr",
+   "date": "2026-12-17",
+   "cat": "transport",
+   "kind": "transport",
+   "pay": "card",
+   "amount": 2.78,
+   "currency": "GBP",
+   "gbp": 2.78,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-17T08:59:20.858Z"
   }
  ]
 }
