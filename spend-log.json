@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:06:25.302Z",
+ "updated": "2026-12-18T06:48:24.670Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3660,6 +3660,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-17T12:06:23.930Z"
+  },
+  {
+   "id": "mxsmmyslsdxv",
+   "date": "2026-12-18",
+   "cat": "transport",
+   "kind": "transport",
+   "pay": "card",
+   "amount": 1.75,
+   "currency": "GBP",
+   "gbp": 1.75,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-18T06:48:23.205Z"
   }
  ]
 }
