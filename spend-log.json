@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:48:24.670Z",
+ "updated": "2026-12-18T11:49:22.905Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3673,6 +3673,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-18T06:48:23.205Z"
+  },
+  {
+   "id": "mxsxe09ezwlj",
+   "date": "2026-12-18",
+   "cat": "shop",
+   "kind": "shopping",
+   "pay": "card",
+   "amount": 14.59,
+   "currency": "GBP",
+   "gbp": 14.59,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-18T11:49:20.978Z"
   }
  ]
 }
