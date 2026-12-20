@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:01:46.759Z",
+ "updated": "2026-12-20T12:44:22.285Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3777,6 +3777,19 @@
    "rate": 1,
    "note": "Laundry",
    "ts": "2026-12-20T10:01:45.539Z"
+  },
+  {
+   "id": "mxvu8frtxzks",
+   "date": "2026-12-20",
+   "cat": "other",
+   "kind": "activities",
+   "pay": "card",
+   "amount": 10.98,
+   "currency": "GBP",
+   "gbp": 10.98,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-20T12:44:20.825Z"
   }
  ]
 }
