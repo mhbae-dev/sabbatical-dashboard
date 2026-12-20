@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:44:33.187Z",
+ "updated": "2026-12-20T14:04:06.953Z",
  "entries": [
   {
    "id": "mvfusx39nkux",
@@ -3803,6 +3803,19 @@
    "rate": 1,
    "note": "",
    "ts": "2026-12-20T12:44:31.856Z"
+  },
+  {
+   "id": "mxvx2zs894dl",
+   "date": "2026-12-20",
+   "cat": "food",
+   "kind": "meals",
+   "pay": "card",
+   "amount": 23.23,
+   "currency": "GBP",
+   "gbp": 23.23,
+   "rate": 1,
+   "note": "",
+   "ts": "2026-12-20T14:04:05.672Z"
   }
  ]
 }
