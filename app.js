@@ -125,11 +125,14 @@ function renderOverview(M){
     v.className = "verdict ok";
     v.innerHTML = `<div class="icon" aria-hidden="true">✓</div><div><strong>The plan fits with a ${gbp(M.buffer)} buffer</strong><p>Estimates add up to ${gbp(M.totalPlan)} against your ${gbp(B)} budget.${M.buffer<200?" That's under the £200 cushion your spreadsheet asks for.":""}</p></div>`;
   }
+  // money set aside for a "Final week" stop that hasn't started: its ground costs + its flights still to book
+  const fw = M.stops.find(s=>/^final week/i.test(s.where) && D(s.start)>today);
+  const fwCost = fw ? fw.total + sum(M.flights.filter(f=>!f.booked && /^final week/i.test(f.booking||"")),f=>f.cost) : 0;
   const k = [
     {l:"Total budget",v:gbp(B),n:`${M.nights} nights · ${M.groups.length} legs`},
     {l:"Planned spend",v:gbp(Math.round(M.totalPlan),0),n:M.buffer<0?`${gbp(-M.buffer)} over budget`:`${gbp(M.buffer)} under budget`,cls:M.buffer<0?"crit":""},
     {l:"Committed so far",v:gbp(M.totalCommitted),n:`${Math.round(M.totalCommitted/B*100)}% of budget · ${M.d.spend.length} payments`},
-    {l:"Left in the pot",v:gbp(B-M.totalCommitted),n:`Plan still needs ${gbp(M.totalPlan-M.totalCommitted)}`}
+    {l:"Left in the pot",v:gbp(B-M.totalCommitted),n:fw?`${gbp(B-M.totalCommitted-fwCost)} after about ${gbp(fwCost)} for the final week`:`Plan still needs ${gbp(M.totalPlan-M.totalCommitted)}`}
   ];
   $("kpis").innerHTML = k.map(x=>`<div class="kpi ${x.cls||""}"><div class="eyebrow">${x.l}</div><div class="v">${x.v}</div><div class="n">${x.n}</div></div>`).join("");
 
